@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Archives et produits orbitaux locaux
+/donnees/0*/
+*.zip.00?
+/03_CTX.zip
+/04_OPMap.zip
+/02_a_CASSIS_georeferenced_sRGB_mosaic.zip
+/resultats/contacts_examines.csv
